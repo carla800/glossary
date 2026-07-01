@@ -1,0 +1,11 @@
+{
+  "name": "glossario-tecnico",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "verify": "sonar -Dsonar.host.url=%SONAR_LOCAL_HOST_URL% -Dsonar.token=%SONAR_TOKEN_LOCAL% -Dsonar.projectKey=technical-glossary"
+  },
+  "devDependencies": {
+    "@sonar/scan": "^4.3.8"
+  }
+}
